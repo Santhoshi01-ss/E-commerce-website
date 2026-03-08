@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CARA | Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">CARA</div>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section id="products">
+        <h2>Featured Products</h2>
+        <p>Luxury styles curated for you</p>
+    
+        <div class="pro-container">
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Classic T-Shirt</h5>
+                <span>₹799</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Classic T-Shirt',799)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Classic T-Shirt',799)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src=https://i5.walmartimages.com/seo/YWDJ-Semi-Formal-Dresses-Women-Wedding-Guest-Prom-Midi-Wrap-Vintage-Lace-Knee-Length-Short-Sleeve-Party-Ballgown-Evening-Graduation-Birthday-Tea_edbeee14-bbaa-430c-8f38-c94c51339c89.b2dd3d0751db74a6433d70d79a1c2990.jpeg>
+                <h5>Elegant Dress</h5>
+                <span>₹1299</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Elegant Dress',1299)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Elegant Dress',1299)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src=https://www.beyoung.in/blog/wp-content/uploads/2018/11/Neck-Wear-For-Cocktail-Party-Dress-for-Men-853x1024.jpg>
+                <h5>Party Dress</h5>
+                <span>₹2199</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Party Dress',2199)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Party Dress',2199)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8iIqcU5mMYbPWnwAZeZpwxglpeQV74VozgQ&s>
+                <h5>Couple Dress</h5>
+                <span>₹1999</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Designer Shoes',1999)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Designer Shoes',1999)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Tonned Jeans</h5>
+                <span>₹1799</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>28</option>
+                    <option>30</option>
+                    <option>32</option>
+                    <option>34</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Luxury Handbag',1799)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Luxury Handbag',1799)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1520975916090-3105956dac38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Casual Hoodie</h5>
+                <span>₹1499</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Casual Hoodie',1499)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Casual Hoodie',1499)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://wholetex.sgp1.cdn.digitaloceanspaces.com/full/weekend-passions-couple-combo-set-night-wear-3726.jpg">
+                <h5>Night Dress</h5>
+                <span>₹1599</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>28</option>
+                    <option>30</option>
+                    <option>32</option>
+                    <option>34</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Denim Jeans',1599)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Denim Jeans',1599)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1542060748-10c28b62716f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Formal Shirt</h5>
+                <span>₹1199</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Formal Shirt',1199)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Formal Shirt',1199)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src=https://rukminim2.flixcart.com/image/480/640/xif0q/watch/9/k/t/1-analog-watch-elivor-men-original-imahen9saxjduuhz.jpeg?q=90>
+                <h5>Luxury Watch</h5>
+                <span>₹2999</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>Standard</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Luxury Watch',2999)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Luxury Watch',2999)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Summer Top</h5>
+                <span>₹899</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Summer Top',899)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Summer Top',899)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Leather Boots</h5>
+                <span>₹2699</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Leather Boots',2699)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Leather Boots',2699)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Casual Shirt</h5>
+                <span>₹999</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Casual Shirt',999)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Casual Shirt',999)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Office Blazer</h5>
+                <span>₹2899</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Office Blazer',2899)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Office Blazer',2899)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Beauty Products</h5>
+                <span>₹1899</span>
+                <button onclick="addToCartWithSize(this,'Casual Sneakers',1899)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Casual Sneakers',1899)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1526178612159-1e6cbb1e72c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Travel Backpack</h5>
+                <span>₹1999</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>Small</option>
+                    <option>Medium</option>
+                    <option>Large</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Travel Backpack',1999)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Travel Backpack',1999)">Buy Now</button>
+            </div>
+    
+            <div class="pro">
+                <img
+                    src="https://images.unsplash.com/photo-1517841905240-472988babdf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+                <h5>Luxury Scarf</h5>
+                <span>₹999</span>
+                <select class="size-select">
+                    <option value="">Select Size</option>
+                    <option>Small</option>
+                    <option>Medium</option>
+                    <option>Large</option>
+                </select>
+                <button onclick="addToCartWithSize(this,'Luxury Scarf',999)">Add to Cart</button>
+                <button class="buy-btn" onclick="buyNowWithSize(this,'Luxury Scarf',999)">Buy Now</button>
+            </div>
+    
+        </div>
+    </section>
+
+<div class="pro">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+    <h5>Classic T-Shirt</h5>
+    <span>₹799</span>
+
+    <select class="size-select">
+        <option value="">Select Size</option>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+    </select>
+
+    <button onclick="addToCartWithSize(this,'Classic T-Shirt',799)">
+        Add to Cart
+    </button>
+    <button class="buy-btn" onclick="buyNowWithSize(this,'Classic T-Shirt',799)">
+        Buy Now
+    </button>
+</div>
+
+    <section id="cart">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+        <button class="checkout-btn" onclick="showCheckout()">Proceed to Buy</button>
+    </section>
+    <section id="checkout">
+        <h2>Delivery Address</h2>
+
+        <form id="address-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Mobile Number" required>
+            <input type="text" placeholder="Address" required>
+            <input type="text" placeholder="City" required>
+            <input type="text" placeholder="Pincode" required>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+    <!-- Checkout Section -->
+    <section id="checkout" style="display:none;">
+        <h2>Checkout</h2>
+        <p>Please enter your delivery details:</p>
+        <form id="checkout-form">
+            <label>Full Name:</label><br>
+            <input type="text" id="name" required><br><br>
+    
+            <label>Address:</label><br>
+            <textarea id="address" rows="3" required></textarea><br><br>
+    
+            <label>City:</label><br>
+            <input type="text" id="city" required><br><br>
+    
+            <label>State:</label><br>
+            <input type="text" id="state" required><br><br>
+    
+            <label>Pincode:</label><br>
+            <input type="text" id="pincode" required><br><br>
+    
+            <h3>Order Summary:</h3>
+            <ul id="order-summary"></ul>
+            <h3>Total: ₹<span id="order-total">0</span></h3>
+    
+            <button type="submit">Confirm & Buy</button>
+            <button type="button" onclick="closeCheckout()">Cancel</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <p>© 2026 CARA. Premium Fashion Store</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
